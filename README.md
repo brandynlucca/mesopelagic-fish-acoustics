@@ -1,5 +1,7 @@
 # Mesopelagic Fish Acoustics
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25852651.svg)](https://doi.org/10.5281/zenodo.25852651)
+
 - [Paper datasets](data/paper/) include the species index and five workbooks. TS–length relationships are in [models.xlsx](data/paper/models.xlsx).
 - [Figure scripts](scripts/) use [numbered inputs](data/scripts/). Run scripts from the repository root.
 - [Artwork](assets/art/) includes fish silhouettes and anatomical illustrations.
@@ -8,6 +10,4 @@
 
 ## Citation
 
-Please cite the accompanying paper when using the data, code, or artwork.
-
-Lucca, B. M. *When target strength models meet messy biology: uncertainty in mesopelagic fish scattering properties*. Unpublished manuscript.
+Lucca, B. (2026). *brandynlucca/mesopelagic-fish-acoustics: Mesopelagic Fish Acoustics v1.0.0* [Software]. Zenodo. <https://doi.org/10.5281/zenodo.25852651>
