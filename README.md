@@ -8,4 +8,6 @@
 
 ## Citation
 
-Lucca, B. M. (2026). *Mesopelagic Fish Acoustics* [Data and code]. [GitHub](https://github.com/brandynlucca/mesopelagic-fish-acoustics/tree/ebeb376c77938d8297b2f2d96b4e69c6e53181f2).
+Please cite the accompanying paper when using the data, code, or artwork.
+
+Lucca, B. M. *When target strength models meet messy biology: uncertainty in mesopelagic fish scattering properties*. Unpublished manuscript.
