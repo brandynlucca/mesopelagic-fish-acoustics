@@ -5,3 +5,7 @@
 - [Artwork](assets/art/) includes fish silhouettes and anatomical illustrations.
 
 [CC BY 4.0](LICENSE) for data, documentation, and artwork. [MIT](scripts/LICENSE) for code.
+
+## Citation
+
+Lucca, B. M. (2026). *Mesopelagic Fish Acoustics* [Data and code]. [GitHub](https://github.com/brandynlucca/mesopelagic-fish-acoustics/tree/ebeb376c77938d8297b2f2d96b4e69c6e53181f2).
