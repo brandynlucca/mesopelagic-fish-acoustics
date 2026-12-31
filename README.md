@@ -10,4 +10,4 @@
 
 ## Citation
 
-Lucca, B. (2026). *brandynlucca/mesopelagic-fish-acoustics: Mesopelagic Fish Acoustics v1.0.0* [Software]. Zenodo. <https://doi.org/10.5281/zenodo.25852651>
+Lucca, B. (2026). *mesopelagic-fish-acoustics: Data, figure scripts, and artwork for mesopelagic fish acoustics. v1.0.0* [Software]. Zenodo. <https://doi.org/10.5281/zenodo.25852652>
