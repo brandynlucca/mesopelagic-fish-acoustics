@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="108.22124mm"
+   height="4.0060987mm"
+   viewBox="0 0 108.22125 4.0060988"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   sodipodi:docname="horizontal_double_arrow.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.5233586"
+     inkscape:cx="89.604642"
+     inkscape:cy="31.837547"
+     inkscape:window-width="1920"
+     inkscape:window-height="1057"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-114.07497,-103.49745)">
+    <g
+       id="g116"
+       transform="matrix(0.26458333,0,0,0.26458333,62.481223,39.09008)">
+      <path
+         d="m 195.00001,250.99999 18.02518,-7.57057 v 15.14116 z"
+         fill="#20252a"
+         stroke="none"
+         stroke-width="1.8"
+         stroke-linejoin="round"
+         id="path9"
+         style="stroke-width:3;stroke-dasharray:none" />
+      <path
+         d="M 604.02518,250.99999 586,243.42942 v 15.14116 z"
+         fill="#20252a"
+         stroke="none"
+         stroke-width="1.8"
+         stroke-linejoin="round"
+         id="path9-8"
+         style="stroke-width:3;stroke-dasharray:none" />
+      <g
+         id="g115">
+        <line
+           x1="400"
+           y1="251"
+           x2="200"
+           y2="251"
+           stroke="#20252a"
+           stroke-width="1"
+           fill="none"
+           id="line9"
+           style="stroke-width:3;stroke-dasharray:none" />
+        <line
+           x1="398"
+           y1="251"
+           x2="598"
+           y2="251"
+           stroke="#20252a"
+           stroke-width="1"
+           fill="none"
+           id="line10"
+           style="stroke-width:3;stroke-dasharray:none" />
+      </g>
+    </g>
+  </g>
+</svg>

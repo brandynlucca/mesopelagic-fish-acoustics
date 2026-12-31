@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="68.602745mm"
+   height="117.31913mm"
+   viewBox="0 0 68.602745 117.31913"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   sodipodi:docname="acoustic.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.0771772"
+     inkscape:cx="98.405352"
+     inkscape:cy="251.11932"
+     inkscape:window-width="1920"
+     inkscape:window-height="1057"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <linearGradient
+       id="sonar-fill-fade"
+       gradientUnits="userSpaceOnUse"
+       x1="32"
+       y1="230"
+       x2="682"
+       y2="230"
+       gradientTransform="matrix(0.25,0,0,0.25,107.82951,77.842735)">
+      <stop
+         offset="0"
+         stop-color="#ddf5ff"
+         stop-opacity="0.48"
+         id="stop1" />
+      <stop
+         offset="0.45"
+         stop-color="#ddf5ff"
+         stop-opacity="0.28"
+         id="stop2" />
+      <stop
+         offset="1"
+         stop-color="#ddf5ff"
+         stop-opacity="0.03"
+         id="stop3" />
+    </linearGradient>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-107.82952,-77.842742)">
+    <path
+       id="sonar-beam-shape"
+       d="m 142.13102,77.842742 34.30086,112.192818 a 117.31912,117.31912 0 0 1 -68.60173,0 z"
+       style="display:inline;visibility:visible;fill:url(#sonar-fill-fade);fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.406954;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="sonar beam shape" />
+    <path
+       id="sonar-wavefront-1"
+       d="m 146.85915,93.324693 c -2.95459,0.887403 -6.58095,1.015367 -9.49554,0.124887"
+       style="display:inline;visibility:visible;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#ffffff;stroke-width:1.40538;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.882974"
+       inkscape:label="sonar wavefront 1"
+       sodipodi:nodetypes="cc" />
+    <path
+       id="sonar-wavefront-2"
+       d="m 150.59415,105.55366 c -5.31162,1.62093 -11.44638,1.24275 -16.80903,-0.40237"
+       style="display:inline;visibility:visible;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#ffffff;stroke-width:1.47736;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.838621"
+       inkscape:label="sonar wavefront 2"
+       sodipodi:nodetypes="cc" />
+    <path
+       id="sonar-wavefront-3"
+       d="m 154.26995,117.54197 c -6.97419,2.13709 -16.8139,2.26879 -24.27731,0.003"
+       style="display:inline;visibility:visible;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#ffffff;stroke-width:1.46503;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.794267"
+       inkscape:label="sonar wavefront 3"
+       sodipodi:nodetypes="cc" />
+    <path
+       id="sonar-wavefront-4"
+       d="m 157.96537,129.64369 c -10.12506,3.02923 -21.53717,3.00518 -31.66223,-0.024"
+       style="display:inline;visibility:visible;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#ffffff;stroke-width:1.46503;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.70624"
+       inkscape:label="sonar wavefront 4"
+       sodipodi:nodetypes="cc" />
+    <path
+       id="sonar-wavefront-5"
+       d="m 161.66349,141.74684 c -13.09812,4.04776 -26.52718,3.73179 -39.05994,-0.0333"
+       style="display:inline;visibility:visible;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#ffffff;stroke-width:1.46503;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.597503"
+       inkscape:label="sonar wavefront 5"
+       sodipodi:nodetypes="cc" />
+    <path
+       id="sonar-wavefront-6"
+       d="m 165.349,153.79532 c -14.94044,4.501 -31.49463,4.49731 -46.43507,-0.004"
+       style="display:inline;visibility:visible;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#ffffff;stroke-width:1.46503;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.488765"
+       inkscape:label="sonar wavefront 6"
+       sodipodi:nodetypes="cc" />
+    <path
+       id="sonar-wavefront-7"
+       d="m 168.98112,165.67431 c -17.3481,5.23697 -36.40869,5.43668 -53.7568,0.19971"
+       style="display:inline;visibility:visible;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#ffffff;stroke-width:1.46503;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.380027"
+       inkscape:label="sonar wavefront 7"
+       sodipodi:nodetypes="cc" />
+    <path
+       id="sonar-wavefront-8"
+       d="m 172.72245,177.93085 c -19.75576,5.97296 -41.42711,5.97911 -61.18286,0.006"
+       style="display:inline;visibility:visible;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#ffffff;stroke-width:1.46503;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.27129"
+       inkscape:label="sonar wavefront 8"
+       sodipodi:nodetypes="cc" />
+    <path
+       id="sonar-wavefront-9"
+       d="m 176.22004,189.33885 c -13.36739,4.04627 -27.40446,5.69962 -41.30976,4.8598 -0.0208,-10e-4 -0.0416,-0.003 -0.0623,-0.004 -9.06453,-0.55234 -18.07257,-2.16425 -26.80207,-4.86353"
+       style="display:inline;visibility:visible;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#ffffff;stroke-width:1.46503;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.162552"
+       inkscape:label="sonar wavefront 9"
+       sodipodi:nodetypes="cssc" />
+  </g>
+</svg>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="59.04076mm"
+   height="55.651402mm"
+   viewBox="0 0 59.04076 55.651402"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   sodipodi:docname="optical.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.76167929"
+     inkscape:cx="111.59552"
+     inkscape:cy="105.68753"
+     inkscape:window-width="1920"
+     inkscape:window-height="1057"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <linearGradient
+       id="optical-light-fade"
+       gradientUnits="userSpaceOnUse"
+       x1="32"
+       y1="230"
+       x2="682"
+       y2="230"
+       gradientTransform="matrix(0.24999999,0,0,0.24999999,75.406253,120.65)">
+      <stop
+         offset="0.18666667"
+         stop-color="#fff0b4"
+         stop-opacity="0.8"
+         id="stop1-7" />
+      <stop
+         offset="0.41555557"
+         stop-color="#fff5d5"
+         stop-opacity="0.46"
+         id="stop2-5" />
+      <stop
+         offset="0.64444447"
+         stop-color="#edf7f8"
+         stop-opacity="0.17"
+         id="stop3-4" />
+      <stop
+         offset="0.87111109"
+         stop-color="#edf7f8"
+         stop-opacity="0"
+         id="stop4" />
+    </linearGradient>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-75.40625,-120.65)">
+    <path
+       id="optical-beam-shape"
+       d="m 75.40625,120.65 59.04076,16.97386 c -1.20599,16.69602 -10.95289,29.57319 -23.87002,38.67754 z"
+       style="display:inline;visibility:visible;opacity:0.722892;fill:url(#optical-light-fade);fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.0968227;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="optical beam shape"
+       sodipodi:nodetypes="cccc" />
+  </g>
+</svg>

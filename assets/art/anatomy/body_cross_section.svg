@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="95.929253mm"
+   height="69.649002mm"
+   viewBox="0 0 95.929253 69.649002"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   sodipodi:docname="body_cross_section.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.76167929"
+     inkscape:cx="-17.067551"
+     inkscape:cy="401.08744"
+     inkscape:window-width="1920"
+     inkscape:window-height="1057"
+     inkscape:window-x="3832"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g38" />
+  <defs
+     id="defs1" />
+  <g
+     id="g38"
+     inkscape:label="biology tissue compartments"
+     transform="matrix(0.3175422,0,0,0.31742171,0.015753,-1.04415)"
+     style="stroke-width:0.789468">
+    <path
+       d="m 151,4 c 87,0 143,60 150,121 5,59 -45,95 -150,97 C 46,220 -4,184 1,125 8,64 64,4 151,4 Z"
+       fill="#ffffff"
+       stroke="#20252a"
+       stroke-width="1.42104"
+       stroke-linejoin="round"
+       id="path37" />
+    <g
+       id="g38-g12"
+       inkscape:label="Flesh"
+       transform="translate(3,6)"
+       style="stroke-width:0.789468">
+      <path
+         d="M 140,7 C 70,12 23,50 8,113 c -6,35 16,74 58,88 17,-22 34,-42 74,-52 z"
+         fill="#c6d7df"
+         stroke="#20252a"
+         stroke-width="1.42104"
+         stroke-linejoin="round"
+         id="path38" />
+      <path
+         d="m 156,7 c 70,5 117,43 132,106 6,35 -16,74 -58,88 -17,-22 -34,-42 -74,-52 z"
+         fill="#c6d7df"
+         stroke="#20252a"
+         stroke-width="1.42104"
+         stroke-linejoin="round"
+         id="path39" />
+      <path
+         d="M 31,84 Q 76,43 132,62"
+         fill="none"
+         stroke="#7a919b"
+         stroke-width="0.868415"
+         stroke-linejoin="round"
+         id="path40" />
+      <path
+         d="M 265,84 Q 220,43 164,62"
+         fill="none"
+         stroke="#7a919b"
+         stroke-width="0.868415"
+         stroke-linejoin="round"
+         id="path41" />
+      <path
+         d="M 31,112 Q 76,71 132,90"
+         fill="none"
+         stroke="#7a919b"
+         stroke-width="0.868415"
+         stroke-linejoin="round"
+         id="path42" />
+      <path
+         d="M 265,112 Q 220,71 164,90"
+         fill="none"
+         stroke="#7a919b"
+         stroke-width="0.868415"
+         stroke-linejoin="round"
+         id="path43" />
+      <path
+         d="M 31,140 Q 76,99 132,118"
+         fill="none"
+         stroke="#7a919b"
+         stroke-width="0.868415"
+         stroke-linejoin="round"
+         id="path44" />
+      <path
+         d="M 265,140 Q 220,99 164,118"
+         fill="none"
+         stroke="#7a919b"
+         stroke-width="0.868415"
+         stroke-linejoin="round"
+         id="path45" />
+      <path
+         d="M 31,168 Q 76,127 132,146"
+         fill="none"
+         stroke="#7a919b"
+         stroke-width="0.868415"
+         stroke-linejoin="round"
+         id="path46" />
+      <path
+         d="M 265,168 Q 220,127 164,146"
+         fill="none"
+         stroke="#7a919b"
+         stroke-width="0.868415"
+         stroke-linejoin="round"
+         id="path47" />
+    </g>
+    <g
+       id="g38-g13"
+       inkscape:label="Bone"
+       transform="translate(114,34)"
+       style="stroke-width:0.789468">
+      <path
+         d="M 37,5 27,54 C 4,65 3,94 26,106 l 11,38 11,-38 C 71,94 70,65 47,54 Z"
+         fill="#f6f3e8"
+         stroke="#20252a"
+         stroke-width="1.42104"
+         stroke-linejoin="round"
+         id="path48" />
+      <circle
+         cx="37"
+         cy="80"
+         fill="#f6f3e8"
+         stroke="#20252a"
+         stroke-width="1.42104"
+         id="ellipse48"
+         r="19" />
+      <circle
+         cx="37"
+         cy="80"
+         fill="#ffffff"
+         stroke="#20252a"
+         stroke-width="1.42104"
+         id="ellipse49"
+         r="10" />
+    </g>
+    <g
+       id="g38-g14"
+       inkscape:label="Lipid"
+       transform="translate(76,174)"
+       style="stroke-width:0.789468">
+      <path
+         d="M 5,26 C 22,7 43,7 69,17 95,4 125,6 145,25 114,40 40,42 5,26 Z"
+         fill="#ffc751"
+         stroke="#a87816"
+         stroke-width="1.42104"
+         stroke-linejoin="round"
+         id="path49" />
+    </g>
+  </g>
+</svg>

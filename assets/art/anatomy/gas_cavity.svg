@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="32.703339mm"
+   height="32.703339mm"
+   viewBox="0 0 32.703339 32.703338"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   sodipodi:docname="gas_cavity.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.5233586"
+     inkscape:cx="86.978865"
+     inkscape:cy="4.2668877"
+     inkscape:window-width="1920"
+     inkscape:window-height="1057"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-114.78923,-111.02268)">
+    <g
+       id="g34"
+       inkscape:label="biology section gas"
+       transform="matrix(0.27298279,0,0,0.27298279,113.94298,110.17643)">
+      <g
+         id="g34-g5"
+         inkscape:label="biology section gas">
+        <circle
+           cx="63"
+           cy="63"
+           fill="#e4e7e9"
+           stroke="#20252a"
+           stroke-width="1.8"
+           id="ellipse33"
+           r="59" />
+        <circle
+           cx="63"
+           cy="63"
+           fill="#daf3fc"
+           stroke="#287c8e"
+           stroke-width="1.8"
+           id="ellipse34"
+           r="41" />
+      </g>
+    </g>
+  </g>
+</svg>

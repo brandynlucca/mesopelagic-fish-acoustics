@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="28.600782mm"
+   height="9.2235975mm"
+   viewBox="0 0 28.600782 9.2235975"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   sodipodi:docname="atrophied_swimbladder.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="6.0934343"
+     inkscape:cx="29.704103"
+     inkscape:cy="4.5130543"
+     inkscape:window-width="1920"
+     inkscape:window-height="1057"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-90.487497,-143.93355)">
+    <ellipse
+       cx="104.78789"
+       cy="148.54338"
+       rx="14.089055"
+       ry="4.4028296"
+       id="vrev-74"
+       style="display:inline;visibility:visible;fill:#f2e9d9;fill-opacity:0.473822;fill-rule:nonzero;stroke:#be8c40;stroke-width:0.422672;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:1.54401, 1.2352;stroke-dashoffset:0;stroke-opacity:1" />
+    <path
+       d="m 90.889734,147.65913 q 3.319727,-1.50892 6.337829,0.30189 2.414323,1.50892 4.828647,-0.60351 3.31946,-1.50892 5.43216,0.30162 3.01784,1.50892 6.94108,0 v 1.50892 q -3.92324,1.81081 -7.5446,0.30189 -4.52702,2.11243 -7.846743,0 -4.224867,0.9054 -7.846483,-0.30189 z"
+       id="vrev-75"
+       style="display:inline;visibility:visible;fill:#fbf2dc;fill-opacity:1;fill-rule:nonzero;stroke:#a77736;stroke-width:0.543221;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+  </g>
+</svg>

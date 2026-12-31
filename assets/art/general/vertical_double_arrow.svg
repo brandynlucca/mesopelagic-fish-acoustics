@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="4.0060987mm"
+   height="23.296658mm"
+   viewBox="0 0 4.0060989 23.296658"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   sodipodi:docname="vertical_double_arrow.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.5233586"
+     inkscape:cx="-107.32864"
+     inkscape:cy="64.003315"
+     inkscape:window-width="1920"
+     inkscape:window-height="1057"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-166.19789,-95.03078)">
+    <g
+       id="g117"
+       transform="matrix(0.26458333,0,0,0.26458333,3.3655249,52.174943)">
+      <path
+         d="M 623.00001,250.02518 630.57058,232 h -15.14116 z"
+         fill="#20252a"
+         stroke="none"
+         stroke-width="1.8"
+         stroke-linejoin="round"
+         id="path9-8-0"
+         style="stroke-width:3;stroke-dasharray:none" />
+      <path
+         d="M 623.00001,161.97482 630.57058,180 h -15.14116 z"
+         fill="#20252a"
+         stroke="none"
+         stroke-width="1.8"
+         stroke-linejoin="round"
+         id="path9-8-0-4"
+         style="stroke-width:3;stroke-dasharray:none" />
+      <line
+         x1="623"
+         y1="206"
+         x2="623"
+         y2="166"
+         stroke="#20252a"
+         stroke-width="1"
+         fill="none"
+         id="line12"
+         style="stroke-width:3;stroke-dasharray:none" />
+      <line
+         x1="623"
+         y1="204"
+         x2="623"
+         y2="244"
+         stroke="#20252a"
+         stroke-width="1"
+         fill="none"
+         id="line13"
+         style="stroke-width:3;stroke-dasharray:none" />
+    </g>
+  </g>
+</svg>

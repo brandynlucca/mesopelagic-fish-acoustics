@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="18.079981mm"
+   height="44.572536mm"
+   viewBox="0 0 18.079981 44.572536"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   sodipodi:docname="backbone.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.5233586"
+     inkscape:cx="251.08993"
+     inkscape:cy="-21.990883"
+     inkscape:window-width="1920"
+     inkscape:window-height="1057"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-99.703525,-110.12497)">
+    <path
+       d="m 108.74352,110.35042 -3.17543,15.55366 c -7.303467,3.49164 -7.621009,12.69687 -0.31754,16.50593 l 3.49297,12.06203 3.49296,-12.06203 c 7.30347,-3.80906 6.98593,-13.01429 -0.31754,-16.50593 z"
+       fill="#f6f3e8"
+       stroke="#20252a"
+       stroke-width="0.451155"
+       stroke-linejoin="round"
+       id="path48" />
+    <ellipse
+       cx="108.74352"
+       cy="134.15704"
+       fill="#f6f3e8"
+       stroke="#20252a"
+       stroke-width="0.451155"
+       id="ellipse48"
+       rx="6.0333018"
+       ry="6.0310125" />
+    <ellipse
+       cx="108.74352"
+       cy="134.15704"
+       fill="#ffffff"
+       stroke="#20252a"
+       stroke-width="0.451155"
+       id="ellipse49"
+       rx="3.175422"
+       ry="3.174217" />
+  </g>
+</svg>

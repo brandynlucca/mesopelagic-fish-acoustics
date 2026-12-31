@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="80.824409mm"
+   height="51.962994mm"
+   viewBox="0 0 80.824409 51.962994"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   sodipodi:docname="research_vessel.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="2.1543544"
+     inkscape:cx="129.27307"
+     inkscape:cy="105.13591"
+     inkscape:window-width="1920"
+     inkscape:window-height="1057"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-64.558335,-122.50209)">
+    <path
+       id="main-deckhouse"
+       d="m 103.45506,140.49649 v -4.60813 h 23.63709 l 2.52129,3.9052 -7.24871,0.70293 z"
+       style="display:inline;visibility:visible;fill:#eeefe7;fill-opacity:1;fill-rule:nonzero;stroke:#304753;stroke-width:0.575;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="main deckhouse" />
+    <path
+       id="funnel"
+       d="m 107.47336,135.88836 v -3.35848 h 1.96976 l 1.18185,3.35848 z"
+       style="display:inline;visibility:visible;fill:#b4c6ca;fill-opacity:1;fill-rule:nonzero;stroke:#304753;stroke-width:0.575;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="funnel" />
+    <path
+       id="funnel-cap"
+       d="m 107.23699,132.45178 h 2.28492 l 0.15758,0.62483 h -2.4425 z"
+       style="display:inline;visibility:visible;fill:#486e81;fill-opacity:1;fill-rule:nonzero;stroke:#304753;stroke-width:0.450001;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="funnel cap" />
+    <path
+       id="wheelhouse"
+       d="m 113.46143,135.88836 v -5.07677 h 15.04895 l -1.33944,5.07677 z"
+       style="display:inline;visibility:visible;fill:#f4f3eb;fill-opacity:1;fill-rule:nonzero;stroke:#304753;stroke-width:0.575;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="wheelhouse" />
+    <path
+       id="bridge-roof"
+       d="m 112.8311,130.34297 h 16.3096 l -0.15758,0.54673 H 112.8311 Z"
+       style="display:inline;visibility:visible;fill:#d6e1e1;fill-opacity:1;fill-rule:nonzero;stroke:#304753;stroke-width:0.499999;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="bridge roof" />
+    <rect
+       id="bridge-window-a"
+       x="114.64328"
+       y="131.90504"
+       width="3.3879836"
+       height="1.9526016"
+       rx="0.30000004"
+       style="display:inline;visibility:visible;fill:#476e82;fill-opacity:1;fill-rule:nonzero;stroke:#304753;stroke-width:0.375;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="bridge window a"
+       ry="0.30000001" />
+    <rect
+       id="bridge-window-b"
+       x="119.05553"
+       y="131.90504"
+       width="3.3879836"
+       height="1.9526016"
+       rx="0.30000004"
+       style="display:inline;visibility:visible;fill:#476e82;fill-opacity:1;fill-rule:nonzero;stroke:#304753;stroke-width:0.375;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="bridge window b"
+       ry="0.30000001" />
+    <path
+       id="bridge-window-c"
+       d="m 123.4678,131.90505 h 3.70314 l -0.55153,1.9526 h -3.15161 z"
+       style="display:inline;visibility:visible;fill:#476e82;fill-opacity:1;fill-rule:nonzero;stroke:#304753;stroke-width:0.375;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="bridge window c" />
+    <rect
+       id="lower-window-a"
+       x="110.86134"
+       y="137.05992"
+       width="2.1273386"
+       height="1.327769"
+       rx="0.25"
+       style="display:inline;visibility:visible;fill:#6b91a3;fill-opacity:1;fill-rule:nonzero;stroke:#304753;stroke-width:0.375;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="lower window a"
+       ry="0.25" />
+    <rect
+       id="lower-window-b"
+       x="114.40691"
+       y="137.05992"
+       width="2.1273386"
+       height="1.327769"
+       rx="0.25"
+       style="display:inline;visibility:visible;fill:#6b91a3;fill-opacity:1;fill-rule:nonzero;stroke:#304753;stroke-width:0.375;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="lower window b"
+       ry="0.25" />
+    <path
+       id="door"
+       d="m 105.58239,140.49649 v -3.43657 h 2.04855 v 3.43657"
+       style="display:inline;visibility:visible;fill:#d8e3df;fill-opacity:1;fill-rule:nonzero;stroke:#304753;stroke-width:0.399999;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="door" />
+    <path
+       id="door-handle"
+       d="m 107.07941,138.77821 h 0.23637"
+       style="display:inline;visibility:visible;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#304753;stroke-width:0.450001;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="door handle" />
+    <path
+       id="deck-separation"
+       d="m 104.00659,135.96646 h 23.00677"
+       style="display:inline;visibility:visible;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#859fa9;stroke-width:0.275;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="deck separation" />
+    <path
+       id="mast"
+       d="m 119.92223,130.34297 -0.23637,-5.6235 h 0.39396 l 0.55152,5.6235 z"
+       style="display:inline;visibility:visible;fill:#bed0d3;fill-opacity:1;fill-rule:nonzero;stroke:#304753;stroke-width:0.450001;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="mast" />
+    <path
+       id="radar-bracket"
+       d="m 120.1586,127.76553 h 2.28492 v -1.01535"
+       style="display:inline;visibility:visible;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#304753;stroke-width:0.499999;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="radar bracket" />
+    <rect
+       id="radar"
+       x="120.94651"
+       y="126.20345"
+       width="3.3091934"
+       height="0.54672843"
+       rx="0.37500003"
+       style="display:inline;visibility:visible;fill:#eeefe7;fill-opacity:1;fill-rule:nonzero;stroke:#304753;stroke-width:0.375;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="radar"
+       ry="0.375" />
+    <path
+       id="antenna"
+       d="m 119.84344,124.71947 v -2.0307"
+       style="display:inline;visibility:visible;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#304753;stroke-width:0.375;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="antenna" />
+    <rect
+       id="crane-base"
+       x="95.418442"
+       y="139.16873"
+       width="2.4424999"
+       height="1.327769"
+       rx="0.5"
+       style="display:inline;visibility:visible;fill:#9fb7c0;fill-opacity:1;fill-rule:nonzero;stroke:#304753;stroke-width:0.499999;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="crane base"
+       ry="0.5" />
+    <path
+       id="crane-lower-boom"
+       d="m 96.206347,139.40304 -2.36371,-6.01401 0.787903,-0.39053 2.4425,6.17023 z"
+       style="display:inline;visibility:visible;fill:#dce6e1;fill-opacity:1;fill-rule:nonzero;stroke:#304753;stroke-width:0.499999;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="crane lower boom" />
+    <path
+       id="crane-upper-boom"
+       d="m 94.157798,133.77955 -7.40629,-3.90521 0.315162,-0.70293 7.64266,3.82709 z"
+       style="display:inline;visibility:visible;fill:#dce6e1;fill-opacity:1;fill-rule:nonzero;stroke:#304753;stroke-width:0.499999;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="crane upper boom" />
+    <ellipse
+       id="crane-pivot"
+       cx="94.315376"
+       cy="133.38902"
+       style="display:inline;visibility:visible;fill:#91acb7;fill-opacity:1;fill-rule:nonzero;stroke:#304753;stroke-width:0.399999;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="crane pivot"
+       rx="0.44122577"
+       ry="0.43738273" />
+    <path
+       id="hydraulic-rod"
+       d="m 96.285137,138.30958 -1.024274,-2.81175"
+       style="display:inline;visibility:visible;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#65838f;stroke-width:0.950001;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="hydraulic rod" />
+    <ellipse
+       id="winch-left"
+       cx="89.903122"
+       cy="139.48114"
+       rx="0.47274193"
+       ry="0.93724877"
+       style="display:inline;visibility:visible;fill:#bdced1;fill-opacity:1;fill-rule:nonzero;stroke:#304753;stroke-width:0.425;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="winch left" />
+    <rect
+       id="winch-drum"
+       x="89.618477"
+       y="138.53221"
+       width="3.3381014"
+       height="1.710778"
+       rx="0.5"
+       style="display:inline;visibility:visible;fill:#91aab4;fill-opacity:1;fill-rule:nonzero;stroke:#304753;stroke-width:0.46357;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="winch drum"
+       ry="0.5" />
+    <ellipse
+       id="winch-right"
+       cx="92.461449"
+       cy="139.48114"
+       rx="0.47274193"
+       ry="0.93724877"
+       style="display:inline;visibility:visible;fill:#bdced1;fill-opacity:1;fill-rule:nonzero;stroke:#304753;stroke-width:0.425;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="winch right" />
+    <path
+       id="hull"
+       d="m 78.872476,140.41839 h 28.522094 q 18.20057,0 32.30403,-2.03071 l 5.35774,-1.17156 -1.49701,3.28037 q -1.26065,3.12417 -3.78194,4.53004 -1.81218,0.93725 -5.27895,1.09346 H 83.363525 q -2.600081,0 -3.624355,-1.48398 z"
+       style="display:inline;visibility:visible;fill:#6596ae;fill-opacity:1;fill-rule:nonzero;stroke:#304753;stroke-width:0.65;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="hull" />
+    <path
+       id="lower-hull-band"
+       d="m 79.66038,144.01118 q 23.47951,1.9526 54.75927,0.62483 4.96379,-0.23431 8.1154,-2.10881 -1.18185,1.79639 -2.75766,2.49933 -1.81218,0.93725 -5.27895,1.09346 H 83.363525 q -2.600081,0 -3.624355,-1.48398 z"
+       style="display:inline;visibility:visible;fill:#42758f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.65;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="lower hull band" />
+    <path
+       id="gunwale"
+       d="m 79.424009,141.12133 h 27.812981 q 18.51572,-0.0781 32.69798,-2.18692 l 4.56984,-1.01535"
+       style="display:inline;visibility:visible;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#e9eee7;stroke-width:0.75;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="gunwale" />
+    <path
+       id="bow-hawse"
+       d="m 141.10486,140.36087 a 0.39062312,0.78770072 80.141271 0 1 -1.55187,0.27125 0.39062312,0.78770072 80.141271 0 1 1.55187,-0.27125 z"
+       style="display:inline;visibility:visible;fill:#33566c;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.65;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="bow hawse" />
+    <ellipse
+       id="porthole-a"
+       cx="118.81917"
+       cy="142.37099"
+       style="display:inline;visibility:visible;fill:#d4e1e1;fill-opacity:1;fill-rule:nonzero;stroke:#304753;stroke-width:0.399999;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="porthole a"
+       rx="0.39395159"
+       ry="0.3905203" />
+    <path
+       id="hoist-cable"
+       d="m 86.716528,130.03023 c 0,0 -8.106095,9.23051 -15.810097,12.77609 -17.526518,8.06616 7.765387,24.46553 8.501557,24.93879 4.62337,2.97225 1.633167,6.54571 1.633167,6.54571"
+       style="display:inline;visibility:visible;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#304753;stroke-width:0.350044;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="hoist cable"
+       sodipodi:nodetypes="cssc" />
+    <ellipse
+       id="porthole-b"
+       cx="121.89198"
+       cy="142.21478"
+       style="display:inline;visibility:visible;fill:#d4e1e1;fill-opacity:1;fill-rule:nonzero;stroke:#304753;stroke-width:0.399999;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:label="porthole b"
+       rx="0.39395159"
+       ry="0.3905203" />
+  </g>
+</svg>
